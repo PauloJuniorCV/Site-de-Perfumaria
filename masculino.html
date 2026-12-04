@@ -5,17 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aura Essence</title>
-    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <header class="cabecalho">
-        <h1>Aura Essence</h1>
+        <a href="index.html" class="logoCabecalho">Aura Essence</a>
 
         <nav aria-label="Menu principal">
             <ul class="menu-principal">
-                <li><a href="index.html" aria-current="page">Início</a></li>
-                <li><a href="masculino.html">Masculino</a></li>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="masculino.html" aria-current="page">Masculino</a></li>
                 <li><a href="feminino.html">Feminino</a></li>
                 <li><a href="unissex.html">Unissex</a></li>
                 <li><a href="formulario.html">Cadastro</a></li>
@@ -24,7 +24,73 @@
     </header>
 
     <main>
-        <h1>Perfumes Masculinos</h1>
+        <div class="cabecalho-categoria">
+            <p class="subtitulo">COLEÇÃO MASCULINA</p>
+            <h1 class="titulo">Perfumes Masculinos</h1>
+            <p>
+                Composição intensa de madeiras nobres, especiarias quentes e notas ambaradas de longa projeção.
+            </p>
+        </div>
+
+        <section class="secaoDestaques">
+
+            <article class="card">
+                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+
+                <div>
+                    <p class="titulo">Noir Absolu</p>
+                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 480,00</p>
+
+                    <a href="" class="destalhes">Ver Detalhes do Perfume</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+
+                <div>
+                    <p class="titulo">Noir Absolu</p>
+                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 480,00</p>
+
+                    <a href="" class="destalhes">Ver Detalhes do Perfume</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+
+                <div>
+                    <p class="titulo">Noir Absolu</p>
+                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 480,00</p>
+
+                    <a href="" class="destalhes">Ver Detalhes do Perfume</a>
+                </div>
+            </article>
+
+        </section>
+
+        <article class="secaoNotas">
+            <div class="colunaUm">
+                <p class="subtitulo">MATÉRIAS-PRIMAS</p>
+                <h2 class="tituloDeSecao">Notas Marcantes <br> da Linha Masculina</h2>
+                <p>Uma lista das nossas melhores notas das fragrancias, temos <br> amadeirados e especiados presentes na coleção.</p>
+            </div>
+
+            <div class="colunaDois">
+                <div class="caixa-notas">
+                    <ul>
+                        <li><span>Madeiras Nobres:</span> Oud envelhecido, Cedro do Atlas e Sândalo.</li>
+                        <li><span>Especiarias Quentes:</span> Cardamomo verde, Pimenta Preta e Noz-moscada.</li>
+                        <li><span>Couro & Tabaco:</span> Acorde esfumaçado para eventos noturnos.</li>
+                        <li><span>Resinas Intensas:</span> Âmbar cinzento e Benjoim de alta fixação.</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
     </main>
 
     <footer>
@@ -34,13 +100,13 @@
                 <p>Alta perfumaria artesanal com identidade e sofisticação.</p>
             </div>
             <div class="divisoria">
-                <p class="titulo">NAVEGAÇÃO</p>
+                <p id="tituloRodape">NAVEGAÇÃO</p>
                 <ul>
-                    <li>Início</li>
-                    <li>Masculinos</li>
-                    <li>Femininos</li>
-                    <li>Unissex</li>
-                    <li>Cadastro</li>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="masculino.html">Masculinos</a></li>
+                    <li><a href="feminino.html">Femininos</a></li>
+                    <li><a href="unissex.html">Unissex</a></li>
+                    <li><a href="">Cadastro</a></li>
                 </ul>
             </div>
             <div class="divisoria">
