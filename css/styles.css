@@ -41,10 +41,18 @@ main {
     padding: 40px 60px;
 }
 
+@media (max-width: 768px) {
+    main {
+        padding: 40px 20px;
+    }
+}
+
 .cabecalho {
     display: flex;
     justify-content: space-between;
+    height: 56px;
     align-items: center;
+    position: relative;
     background-color: var(--cor-de-fundo-menu);
     border-bottom: 1px solid var(--cor-secundaria);
 }
@@ -75,13 +83,12 @@ main {
 .menu-principal a[aria-current="page"] {
     color: var(--cor-secundaria);
     border-bottom: 2px solid var(--cor-secundaria);
-    padding-bottom: 4px;
-
 }
 
 .logoCabecalho {
     text-decoration: none;
     color: var(--cor-secundaria);
+    white-space: nowrap;
     font-size: 25px;
     font-weight: bold;
     padding-left: 60px;
@@ -499,7 +506,7 @@ footer a:hover {
     flex: 1;
 }
 
-.logo {
+.titulo {
     color: var(--cor-secundaria);
 }
 
@@ -511,4 +518,81 @@ footer ul {
     list-style: none;
     margin: 0;
     padding: 0;
+}
+
+@media (max-width: 768px) {
+    #faixaPrincipal {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 32px 20px;
+
+    }
+}
+
+/* RESPONSIVIDADE E MENU LATERAL */ 
+
+#botao-menu {
+    display: none;
+    background-color: transparent;
+    border: 1px solid var(--cor-secundaria);
+    color: var(--cor-secundaria);
+    border-radius: 4px;
+    width: 40px;
+    height: 36px;
+    margin-right: 15px;
+    font-size: 18px;
+    z-index: 20;
+
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    #botao-menu {
+        display: block;
+    }
+
+    .logoCabecalho {
+        padding-left: 40px;
+    }
+
+    .cabecalho {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    header nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--cor-de-fundo-menu);
+        z-index: 10;
+
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+
+    header nav.aberto {
+        max-height: 320px;
+        border-bottom: 2px solid var(--cor-secundaria);
+    }
+
+    .menu-principal {
+        flex-direction: column;
+        gap: 0;
+        margin: 0;
+        padding: 20px 20px;
+    }
+
+    .menu-principal li {
+        border-bottom: 1px solid color-mix(in srgb, var(--cor-complementar) 35%, transparent);
+    }
+
+    .menu-principal a {
+        display: block;
+        padding: 14px 0;
+    }
 }
