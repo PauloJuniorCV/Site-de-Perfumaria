@@ -1,4 +1,3 @@
-/* TEMA ESCURO */
 :root {
     --cor-principal: #1C1C1C;
     --cor-secundaria: #C9A96E;
@@ -11,17 +10,6 @@
     --cor-de-fundo-card: #252525;
 
     --fonte-base: 'Open Sans', sans-serif;
-}
-
-/* TEMA CLARO */
-.tema-claro {
-    --cor-principal: #F5F0E8;
-    --cor-secundaria: #C9A96E;
-    --cor-de-fundo-menu: #efebeb;
-    --cor-fundo: #F5F0E8;
-    --cor-texto: #1C1C1C;
-    --cor-complementar: #6B4F3B;
-    --cor-card: #E8DFD2;
 }
 
 * {
@@ -187,6 +175,7 @@ main {
 
 .secao-tabela {
     padding: 16px 90px;
+    margin-bottom: 60px;
 }
 
 .secao-tabela h2 {
@@ -224,6 +213,71 @@ main {
 .tabela-precos .preco {
     color: var(--cor-secundaria);
     font-weight: 700;
+}
+
+/*responsividade */
+
+@media (max-width: 768px) {
+    #botao-menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--cor-de-fundo-menu);
+    }
+
+    nav.aberto {
+        display: block;
+    }
+
+    .menu-principal {
+        flex-direction: column;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .logoCabecalho {
+        padding-left: 20px;
+    }
+
+    .secao-hero {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .texto-hero h2 {
+        font-size: 40px;
+        line-height: 44px;
+    }
+
+    .secao-hero img {
+        width: 100%;
+    }
+
+    .secao h2 {
+        margin: 16px 0;
+        font-size: 30px;
+    }
+
+    .lista-escolher {
+        grid-template-columns: 1fr;
+        padding: 16px 0;
+    }
+
+    .secao-tabela {
+        padding: 16px 0;
+    }
+
+    .tabela-precos th,
+    .tabela-precos td {
+        padding: 0.5rem;
+        font-size: 14px;
+    }
 }
 
 /* SEÇÃO DESTAQUES */
@@ -594,5 +648,135 @@ footer ul {
     .menu-principal a {
         display: block;
         padding: 14px 0;
+    }
+}
+
+/*CADASTRO*/
+
+.secao-formulario {
+    max-width: 720px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.secao-formulario h2 {
+    color: var(--cor-secundaria);
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.secao-formulario > p {
+    font-size: 18px;
+    margin-bottom: 32px;
+}
+
+/* Agrupamentos */
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-card);
+    border: 2px solid var(--cor-complementar);
+    border-radius: 5px;
+    padding: 24px 30px 8px;
+    margin-bottom: 24px;
+}
+
+/* Título da seção dentro da caixa */
+legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 20px;
+    color: var(--cor-secundaria);
+    font-size: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.campo label,
+.rotulo-grupo {
+    color: var(--cor-texto2);
+    font-weight: 600;
+}
+
+/* Campos */
+
+.entrada {
+    width: 100%;
+    padding: 12px;
+    font-family: var(--fonte-base);
+    font-size: 16px;
+    color: var(--cor-texto2);
+    background-color: var(--cor-de-fundo-card);
+    border: 1px solid var(--cor-complementar);
+    border-radius: 5px;
+}
+
+.entrada:focus {
+    outline: none;
+}
+
+/* Radio e checkbox */
+
+.grupo-opcoes {
+    display: flex;
+    gap: 20px;
+}
+
+.campo .opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+    accent-color: var(--cor-secundaria);
+}
+
+/* Mensagens de erro e sucesso */
+
+.erro {
+    color: var(--cor-secundaria);
+    font-size: 14px;
+}
+
+.mensagem-sucesso {
+    display: none;
+    color: var(--cor-principal);
+    background-color: var(--cor-secundaria);
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.mensagem-sucesso.visivel {
+    display: block;
+}
+
+/* Botão */
+
+.botoes-form {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes-form button {
+    font-family: var(--fonte-base);
+}
+
+
+@media (max-width: 600px) {
+    main {
+        padding: 24px 20px;
+    }
+
+    .grupo-opcoes,
+    .botoes-form {
+        flex-direction: column;
     }
 }
