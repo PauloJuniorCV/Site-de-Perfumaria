@@ -326,7 +326,6 @@ main {
 
 .card img {
     width: 100%;
-    object-fit: cover;
 }
 
 .card .titulo {
