@@ -8,6 +8,7 @@
     --cor-complementar: #6B4F3B;
     --cor-card: #242424;
     --cor-de-fundo-card: #252525;
+    --cor-de-erro: #a22929;
 
     --fonte-base: 'Open Sans', sans-serif;
 }
@@ -278,6 +279,10 @@ main {
         padding: 0.5rem;
         font-size: 14px;
     }
+
+    .imagemprincipal {
+        margin-top: 30px;
+    }
 }
 
 /* SEÇÃO DESTAQUES */
@@ -445,6 +450,7 @@ span {
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     margin-top: 24px;
+    margin-right: 25px;
 }
 
 .card-metrica {
@@ -740,7 +746,7 @@ legend {
 /* Mensagens de erro e sucesso */
 
 .erro {
-    color: var(--cor-secundaria);
+    color: var(--cor-de-erro);
     font-size: 14px;
 }
 
