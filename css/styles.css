@@ -289,51 +289,54 @@ main {
 
 .secaoDestaques {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 32px;
     padding: 20px 60px 60px;
-}
-
-@media (max-width: 1000px) {
-    .secaoDestaques {
-        flex-direction: column;
-        align-items: center;
-        padding: 10px 0 0;
-    }
-}
-
-@media (max-width: 768px) {
-    .secaoDestaques {
-        grid-template-columns: 2fr;
-        padding: 20px 20px;
-    }
 }
 
 .card {
     display: flex;
     flex-direction: column;
     background-color: var(--cor-de-fundo-card);
-    border: solid color-mix(in srgb, var(--cor-secundaria) 25%, transparent) 1px;
+    border: 1px solid color-mix(in srgb, var(--cor-secundaria) 25%, transparent);
     border-radius: 10px;
     overflow: hidden;
 }
 
-.card div {
-    width: 85%;
-    align-self: center;
-    margin: 15px 0 0 0;
-}
-
 .card img {
     width: 100%;
+    height: 260px;
+    /* Trava todas as imagens na mesma altura */
+    object-fit: cover;
+    /* Preenche o espaço sem esticar/achatar */
+    object-position: center;
+    /* Centraliza o frasco no recorte */
+    display: block;
+}
+
+.card div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    /* Faz o conteúdo ocupar toda a altura restante do card */
+    width: 85%;
+    align-self: center;
+    padding: 16px 0;
 }
 
 .card .titulo {
     font-weight: bolder;
     font-size: 25px;
+    margin-bottom: 6px;
+}
+
+.card .descricao {
+    margin-bottom: 16px;
 }
 
 .card .preco {
+    margin-top: auto;
+    /* Empurra preço e botão juntos para a base do card */
     font-weight: bolder;
     font-size: 15px;
     color: var(--cor-secundaria);
@@ -347,14 +350,25 @@ main {
     font-size: 15px;
     font-weight: bold;
     display: inline-flex;
-
     justify-content: center;
     align-items: center;
-
     width: 100%;
     height: 50px;
+    margin-top: 12px;
+}
 
-    margin: 15px 0 15px 0;
+@media (max-width: 1000px) {
+    .secaoDestaques {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 20px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .secaoDestaques {
+        grid-template-columns: 1fr;
+        padding: 20px 0;
+    }
 }
 
 /* SEÇÃO NOTAS */
@@ -589,7 +603,7 @@ footer ul {
     }
 }
 
-/* RESPONSIVIDADE E MENU LATERAL */ 
+/* RESPONSIVIDADE E MENU LATERAL */
 
 #botao-menu {
     display: none;
@@ -670,7 +684,7 @@ footer ul {
     margin-bottom: 8px;
 }
 
-.secao-formulario > p {
+.secao-formulario>p {
     font-size: 18px;
     margin-bottom: 32px;
 }
