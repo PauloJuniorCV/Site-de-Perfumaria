@@ -10,7 +10,7 @@
 
 <body>
     <header class="cabecalho">
-        <h1>Aura Essence</h1>
+        <a href="index.html" class="logoCabecalho">Aura Essence</a>
 
         <nav aria-label="Menu principal">
             <ul class="menu-principal">
@@ -21,6 +21,8 @@
                 <li><a href="formulario.html">Cadastro</a></li>
             </ul>
         </nav>
+
+        <button type="button" id="botao-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
     </header>
 
     <main>
@@ -34,36 +36,36 @@
         <section class="secaoDestaques">
 
             <article class="card">
-                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+                <img src="img/fleur.jpe" alt="Frasco do perfume Noir Absolu">
 
                 <div>
-                    <p class="titulo">Noir Absolu</p>
-                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
-                    <p class="preco">R$ 480,00</p>
+                    <p class="titulo">Fleur d'Or</p>
+                    <p class="descricao">Jasmim Sambac, Baunilha e Rosa<br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 390,00</p>
 
                     <a href="" class="destalhes">Ver Detalhes do Perfume</a>
                 </div>
             </article>
 
             <article class="card">
-                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+                <img src="img/velours_rose.jpe" alt="Frasco do perfume Noir Absolu">
 
                 <div>
-                    <p class="titulo">Noir Absolu</p>
-                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
-                    <p class="preco">R$ 480,00</p>
+                    <p class="titulo">Velours Rose</p>
+                    <p class="descricao">Rosa Damascena, Patchouli e Almíscar <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 510,00</p>
 
                     <a href="" class="destalhes">Ver Detalhes do Perfume</a>
                 </div>
             </article>
 
             <article class="card">
-                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+                <img src="img/eclat_de_nuit.jpe" alt="Frasco do perfume Noir Absolu">
 
                 <div>
-                    <p class="titulo">Noir Absolu</p>
-                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
-                    <p class="preco">R$ 480,00</p>
+                    <p class="titulo">Éclat de Nuit</p>
+                    <p class="descricao">Flor de Laranjeira, Fava Tonka e Âmbar <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 420,00</p>
 
                     <a href="" class="destalhes">Ver Detalhes do Perfume</a>
                 </div>
@@ -72,10 +74,46 @@
         </section>
     </main>
 
+    <section class="secaoNotas">
+        <div class="colunaUm">
+            <img class="img-editorial" src="img/img-principal.png" alt="Composição eitoral da coleção feminina">
+        </div>
+
+        <div class="colunaDois">
+            <p class="subtitulo">ASSINATURA BOTÂNICA</p>
+            <h2 class="tituloDeSecao">A Arte dos Florais Orientais</h2>
+            <p>
+                Pétalas colhidas ao amanhecer são combinadas com baunilha de Madagascar e resinas quentes para projeção
+                elegante. </p>
+
+
+            <div class="grid-metricas">
+                <div class="card-metrica">
+                    <span class="valor-metrica">22%</span>
+                    <h3>Essência Pura</h3>
+                    <p>Concentração intensa</p>
+                </div>
+
+                <div class="card-metrica">
+                    <span class="valor-metrica">12h+</span>
+                    <h3>Fixação na Pele</h3>
+                    <p>Evolução prolongada</p>
+                </div>
+
+                <div class="card-metrica">
+                    <span class="valor-metrica">100%</span>
+                    <h3>Macerado</h3>
+                    <p>Produção em lotes</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
     <footer>
         <div id="faixaPrincipal">
             <div class="divisoria">
-                <p class="logo">AURA ESSENCE</p>
+                <p class="titulo">AURA ESSENCE</p>
                 <p>Alta perfumaria artesanal com identidade e sofisticação.</p>
             </div>
             <div class="divisoria">
@@ -98,6 +136,8 @@
             <p><small>&copy; 2026 Aura Essence — Todos os direitos reservados.</small></p>
         </div>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 

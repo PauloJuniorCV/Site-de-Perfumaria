@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Aura Essence</title>
+</head>
+
+<body>
+    <header class="cabecalho">
+        <a href="index.html" class="logoCabecalho">Aura Essence</a>
+
+        <nav aria-label="Menu principal">
+            <ul class="menu-principal">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="masculino.html">Masculino</a></li>
+                <li><a href="feminino.html">Feminino</a></li>
+                <li><a href="unissex.html">Unissex</a></li>
+                <li><a href="formulario.html"aria-current="page">Cadastro</a></li>
+            </ul>
+        </nav>
+
+        <button type="button" id="botao-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="secao-formulario">
+            <h1>Cadastre-se na Aura Essence</h1>
+            <p>Receba novidades, lançamentos e ofertas exclusivas das nossas fragrâncias.</p>
+
+            <form id="form-cadastro" action="#" method="post" novalidate>
+
+                <fieldset>
+                    <legend>Dados pessoais</legend>
+
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input class="entrada" type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" minlength="3" maxlength="80" required>
+                        <span class="erro" id="erro-nome"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input class="entrada" type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                        <span class="erro" id="erro-email"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input class="entrada" type="tel" id="telefone" name="telefone" placeholder="Ex: (84) 98888-8888" pattern="\(\d{2}\) \d{5}-\d{4}" maxlength="15" required>
+                        <span class="erro" id="erro-telefone"></span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Acesso</legend>
+
+                    <div class="campo">
+                        <label for="senha">Senha</label>
+                        <input class="entrada" type="password" id="senha" name="senha" placeholder="Mínimo de 6 caracteres" minlength="6" required>
+                        <span class="erro" id="erro-senha"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="confirmar-senha">Confirmar senha</label>
+                        <input class="entrada" type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Repita a senha" minlength="6" required>
+                        <span class="erro" id="erro-confirmar-senha"></span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Suas preferências</legend>
+
+                    <div class="campo">
+                        <label for="familia">Família olfativa favorita</label>
+                        <select class="entrada" id="familia" name="familia" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="amadeirado">Amadeirado</option>
+                            <option value="floral">Floral</option>
+                            <option value="oriental">Oriental</option>
+                            <option value="citrico">Cítrico</option>
+                        </select>
+                        <span class="erro" id="erro-familia"></span>
+                    </div>
+
+                    <div class="campo">
+                        <span class="rotulo-grupo" id="rotulo-categoria">Categoria de interesse</span>
+                        <div class="grupo-opcoes" role="radiogroup" aria-labelledby="rotulo-categoria">
+                            <label for="cat-masculino" class="opcao">
+                                <input type="radio" id="cat-masculino" name="categoria" value="masculino" required>
+                                Masculino
+                            </label>
+                            <label for="cat-feminino" class="opcao">
+                                <input type="radio" id="cat-feminino" name="categoria" value="feminino">
+                                Feminino
+                            </label>
+                            <label for="cat-unissex" class="opcao">
+                                <input type="radio" id="cat-unissex" name="categoria" value="unissex">
+                                Unissex
+                            </label>
+                        </div>
+                        <span class="erro" id="erro-categoria"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem (opcional)</label>
+                        <textarea class="entrada" id="mensagem" name="mensagem" rows="4" maxlength="300"></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="novidades" class="opcao">
+                            <input type="checkbox" id="novidades" name="novidades" value="sim">
+                            Quero receber novidades por e-mail
+                        </label>
+                    </div>
+                </fieldset>
+
+                <p class="mensagem-sucesso" id="mensagem-sucesso" role="status"></p>
+
+                <div class="botoes-form">
+                    <button type="submit" class="btn-dourado">Cadastrar</button>
+                    <button type="reset" class="btn-contorno">Limpar</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div id="faixaPrincipal">
+            <div class="divisoria">
+                <p class="logo">AURA ESSENCE</p>
+                <p>Alta perfumaria artesanal com identidade e sofisticação.</p>
+            </div>
+            <div class="divisoria">
+                <p class="titulo">NAVEGAÇÃO</p>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="masculino.html">Masculinos</a></li>
+                    <li><a href="feminino.html">Femininos</a></li>
+                    <li><a href="unissex.html">Unissex</a></li>
+                    <li><a href="formulario.html">Cadastro</a></li>
+                </ul>
+            </div>
+            <div class="divisoria">
+                <p class="titulo">CONTATO & REDES</p>
+                <a href="mailto:contato@auraessence.com.br">contato@auraessence.com.br</a>
+                <a target="_blank" rel="noopener noreferrer" href="">@auraessence.oficial</a>
+            </div>
+        </div>
+        <div id="faixaSecundaria">
+            <p><small>&copy; 2026 Aura Essence — Todos os direitos reservados.</small></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+
+</html>

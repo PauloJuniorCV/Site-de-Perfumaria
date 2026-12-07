@@ -10,7 +10,7 @@
 
 <body>
     <header class="cabecalho">
-        <h1>Aura Essence</h1>
+        <a href="index.html" class="logoCabecalho">Aura Essence</a>
 
         <nav aria-label="Menu principal">
             <ul class="menu-principal">
@@ -21,6 +21,8 @@
                 <li><a href="formulario.html">Cadastro</a></li>
             </ul>
         </nav>
+
+        <button type="button" id="botao-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
     </header>
 
     <main>
@@ -34,48 +36,94 @@
         <section class="secaoDestaques">
 
             <article class="card">
-                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+                <img src="img/oud_imperial.jpe" alt="Frasco do perfume Noir Absolu">
 
                 <div>
-                    <p class="titulo">Noir Absolu</p>
-                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
-                    <p class="preco">R$ 480,00</p>
+                    <p class="titulo">Oud Imperial</p>
+                    <p class="descricao">Oud, Açafrão e Âmbar Dourado <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 560,00</p>
 
                     <a href="" class="destalhes">Ver Detalhes do Perfume</a>
                 </div>
             </article>
 
             <article class="card">
-                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+                <img src="img/vetiver_blanc.jpe" alt="Frasco do perfume Noir Absolu">
 
                 <div>
-                    <p class="titulo">Noir Absolu</p>
-                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
-                    <p class="preco">R$ 480,00</p>
+                    <p class="titulo">Vetiver Blanc</p>
+                    <p class="descricao">Vetiver, Limão Siciliano e Cedro <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 340,00</p>
 
                     <a href="" class="destalhes">Ver Detalhes do Perfume</a>
                 </div>
             </article>
 
             <article class="card">
-                <img src="img/img-principal.png" alt="Frasco do perfume Noir Absolu">
+                <img src="img/santal_noir.jpe" alt="Frasco do perfume Noir Absolu">
 
                 <div>
-                    <p class="titulo">Noir Absolu</p>
-                    <p class="descricao">Oud, Pimenta Preta e Cedro <br> Eau de Parfum • 100 ml</p>
-                    <p class="preco">R$ 480,00</p>
+                    <p class="titulo">Santal Noir</p>
+                    <p class="descricao">Sândalo, Figo Negro e Íris <br> Eau de Parfum • 100 ml</p>
+                    <p class="preco">R$ 490,00</p>
 
                     <a href="" class="destalhes">Ver Detalhes do Perfume</a>
                 </div>
             </article>
-
         </section>
+
+        <section class="secao-piramide">
+            <p class="subtitulo">EVOLUÇÃO DA PELE</p>
+            <h2 class="tituloDeSecao">Entenda a Pirâmide Olfativa</h2>
+            <p>Descubra como as fragrâncias compartilháveis evoluem em três fases ao longo do dia.</p>
+
+            <dl class="secaoDestaques lista-piramide">
+                <div class="passos">
+                    <dt>
+                        <span class="subtitulo">
+                            0 A 15 MINUTOS
+                        </span>
+                        Notas de Topo
+                    </dt>
+                    <dd>
+                        Primeira impressão ao borrifar. Notas cítricas e frescas que evaporam rápido e abrem caminho
+                        para o coração.
+                    </dd>
+                </div>
+
+                <div class="passos">
+                    <dt>
+                        <span class="subtitulo">
+                            15 MIN A 4 HORAS
+                        </span>
+                        Notas de Coração
+                    </dt>
+                    <dd>
+                        A identidade central da fragrância. Traz acordes florais, aromáticos ou especiados que definem o
+                        caráter.
+                    </dd>
+                </div>
+
+                <div class="passos">
+                    <dt>
+                        <span class="subtitulo">
+                            4 A 12+ HORAS
+                        </span>Notas de Fundo
+                    </dt>
+                    <dd>
+                        Base responsável pela fixação e rastro. Madeiras, âmbar, almíscar e resinas que permanecem na
+                        pele por horas.
+                    </dd>
+                </div>
+            </dl>
+        </section>
+
     </main>
 
     <footer>
         <div id="faixaPrincipal">
             <div class="divisoria">
-                <p class="logo">AURA ESSENCE</p>
+                <p class="titulo">AURA ESSENCE</p>
                 <p>Alta perfumaria artesanal com identidade e sofisticação.</p>
             </div>
             <div class="divisoria">
@@ -98,6 +146,8 @@
             <p><small>&copy; 2026 Aura Essence — Todos os direitos reservados.</small></p>
         </div>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 
