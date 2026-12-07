@@ -1,3 +1,5 @@
+/* VARIÁVEIS, RESET E BASE */
+
 :root {
     --cor-principal: #1C1C1C;
     --cor-secundaria: #C9A96E;
@@ -36,6 +38,47 @@ main {
     }
 }
 
+.subtitulo {
+    color: var(--cor-secundaria);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+span {
+    font-weight: bold;
+    color: var(--cor-texto2);
+}
+
+.tituloDeSecao {
+    font-size: 34px;
+    color: var(--cor-texto);
+}
+
+.btn-dourado {
+    text-decoration: none;
+    color: var(--cor-principal);
+    background-color: var(--cor-secundaria);
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.btn-contorno {
+    text-decoration: none;
+    color: var(--cor-secundaria);
+    background-color: var(--cor-principal);
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: 600;
+    border: 2px solid var(--cor-secundaria);
+    margin-left: 15px;
+    font-size: 20px;
+}
+
+/* CABEÇALHO E MENU MOBILE */
+
 .cabecalho {
     display: flex;
     justify-content: space-between;
@@ -50,8 +93,6 @@ main {
     color: var(--cor-secundaria);
     margin: 15px 60px;
 }
-
-/* MENU PRINCIPAL */
 
 .menu-principal {
     list-style: none;
@@ -83,441 +124,69 @@ main {
     padding-left: 60px;
 }
 
-.subtitulo {
+#botao-menu {
+    display: none;
+    background-color: transparent;
+    border: 1px solid var(--cor-secundaria);
     color: var(--cor-secundaria);
-    font-size: 13px;
-    letter-spacing: 2px;
-}
-
-.secao-hero {
-    padding: 60px 90px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 50px;
-}
-
-.texto-hero h2 {
-    font-size: 75px;
-    max-width: 15ch;
-    line-height: 75px;
-    padding-bottom: 15px;
-}
-
-.texto-hero p {
-    max-width: 60ch;
-    padding-bottom: 22px;
-    font-size: 20px;
-}
-
-.secao-hero img {
-    width: 600px;
-    height: auto;
-    border-radius: 5px;
-    border: 1px solid var(--cor-complementar);
-}
-
-.btn-dourado {
-    text-decoration: none;
-    color: var(--cor-principal);
-    background-color: var(--cor-secundaria);
-    padding: 12px;
-    border-radius: 5px;
-    font-weight: 600;
-    font-size: 20px;
-}
-
-.btn-contorno {
-    text-decoration: none;
-    color: var(--cor-secundaria);
-    background-color: var(--cor-principal);
-    padding: 12px;
-    border-radius: 5px;
-    font-weight: 600;
-    border: 2px solid var(--cor-secundaria);
-    margin-left: 15px;
-    font-size: 20px;
-}
-
-.secao h2 {
-    color: var(--cor-secundaria);
-    margin: 16px 90px;
-    font-size: 40px;
-}
-
-.lista-escolher {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 24px;
-    list-style: none;
-    padding: 16px 90px;
-}
-
-.passos {
-    background-color: var(--cor-card);
-    border: 2px solid var(--cor-complementar);
-    border-radius: 5px;
-    padding: 40px 30px;
-}
-
-.passos span {
-    color: var(--cor-secundaria);
-    font-size: 40px;
-}
-
-.passos h3 {
-    font-size: 28px;
-}
-
-.passos p {
+    border-radius: 4px;
+    width: 40px;
+    height: 36px;
+    margin-right: 15px;
     font-size: 18px;
-}
+    z-index: 20;
 
-.secao-tabela {
-    padding: 16px 90px;
-    margin-bottom: 60px;
+    cursor: pointer;
 }
-
-.secao-tabela h2 {
-    color: var(--cor-secundaria);
-    font-size: 40px;
-    margin-top: 40px;
-}
-
-.tabela-precos {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: var(--cor-card);
-    text-align: left;
-}
-
-.tabela-precos caption {
-    text-align: left;
-    padding-bottom: 1rem;
-    color: var(--cor-texto);
-}
-
-.tabela-precos thead th {
-    background-color: var(--cor-complementar);
-    color: var(--cor-texto);
-    text-transform: uppercase;
-}
-
-.tabela-precos th,
-.tabela-precos td {
-    padding: 1rem 1.5rem;
-    color: var(--cor-texto);
-    border-bottom: 1px solid var(--cor-complementar);
-}
-
-.tabela-precos .preco {
-    color: var(--cor-secundaria);
-    font-weight: 700;
-}
-
-/*responsividade */
 
 @media (max-width: 768px) {
     #botao-menu {
         display: block;
     }
 
-    nav {
-        display: block;
+    .logoCabecalho {
+        padding-left: 40px;
+    }
+
+    .cabecalho {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    header nav {
         position: absolute;
         top: 100%;
         left: 0;
-        right: 0;
+        width: 100%;
         background-color: var(--cor-de-fundo-menu);
+        z-index: 10;
+
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
     }
 
-    nav.aberto {
+    header nav.aberto {
+        max-height: 320px;
+        border-bottom: 2px solid var(--cor-secundaria);
         display: block;
     }
 
     .menu-principal {
         flex-direction: column;
+        gap: 0;
         margin: 0;
-        padding: 20px;
-    }
-
-    .logoCabecalho {
-        padding-left: 20px;
-    }
-
-    .secao-hero {
-        flex-direction: column;
-        padding: 20px 0;
-    }
-
-    .texto-hero h2 {
-        font-size: 40px;
-        line-height: 44px;
-    }
-
-    .secao-hero img {
-        width: 100%;
-    }
-
-    .secao h2 {
-        margin: 16px 0;
-        font-size: 30px;
-    }
-
-    .lista-escolher {
-        grid-template-columns: 1fr;
-        padding: 16px 0;
-    }
-
-    .secao-tabela {
-        padding: 16px 0;
-    }
-
-    .tabela-precos th,
-    .tabela-precos td {
-        padding: 0.5rem;
-        font-size: 14px;
-    }
-
-    .imagemprincipal {
-        margin-top: 30px;
-    }
-}
-
-/* SEÇÃO DESTAQUES */
-
-.secaoDestaques {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
-    padding: 20px 60px 60px;
-}
-
-.card {
-    display: flex;
-    flex-direction: column;
-    background-color: var(--cor-de-fundo-card);
-    border: 1px solid color-mix(in srgb, var(--cor-secundaria) 25%, transparent);
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-.card img {
-    width: 100%;
-    height: 260px;
-    /* Trava todas as imagens na mesma altura */
-    object-fit: cover;
-    /* Preenche o espaço sem esticar/achatar */
-    object-position: center;
-    /* Centraliza o frasco no recorte */
-    display: block;
-}
-
-.card div {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    /* Faz o conteúdo ocupar toda a altura restante do card */
-    width: 85%;
-    align-self: center;
-    padding: 16px 0;
-}
-
-.card .titulo {
-    font-weight: bolder;
-    font-size: 25px;
-    margin-bottom: 6px;
-}
-
-.card .descricao {
-    margin-bottom: 16px;
-}
-
-.card .preco {
-    margin-top: auto;
-    /* Empurra preço e botão juntos para a base do card */
-    font-weight: bolder;
-    font-size: 15px;
-    color: var(--cor-secundaria);
-}
-
-.card a {
-    background-color: var(--cor-secundaria);
-    color: var(--cor-principal);
-    text-decoration: none;
-    border-radius: 5px;
-    font-size: 15px;
-    font-weight: bold;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 50px;
-    margin-top: 12px;
-}
-
-@media (max-width: 1000px) {
-    .secaoDestaques {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        padding: 20px 20px;
-    }
-}
-
-@media (max-width: 768px) {
-    .secaoDestaques {
-        grid-template-columns: 1fr;
-        padding: 20px 0;
-    }
-}
-
-/* SEÇÃO NOTAS */
-
-.secaoNotas {
-    display: flex;
-    flex-direction: row;
-    gap: 48px;
-    align-items: center;
-    padding: 35px 0 40px 35px;
-}
-
-.colunaUm {
-    width: 49%;
-}
-
-.colunaDois {
-    width: 49%;
-}
-
-@media (max-width: 768px) {
-    .secaoDestaques {
-        grid-template-columns: 2fr;
         padding: 20px 20px;
     }
 
-    .secaoNotas {
-        flex-direction: column;
-        padding: 32px 20px;
+    .menu-principal li {
+        border-bottom: 1px solid color-mix(in srgb, var(--cor-complementar) 35%, transparent);
     }
 
-    .colunaUm {
-        width: 100%;
-    }
-
-    .colunaDois {
-        width: 100%;
-    }
-}
-
-
-.caixa-notas {
-    background-color: var(--cor-card);
-    border: solid color-mix(in srgb, var(--cor-secundaria) 25%, transparent) 1px;
-    border-radius: 10px;
-    padding: 12px 36px;
-    width: 100%;
-}
-
-.caixa-notas ul {
-    padding-left: 20px;
-}
-
-.colunaDois ul li {
-    color: var(--cor-texto);
-    padding: 30px 10px 30px 10px;
-    border-bottom: 1px solid color-mix(in srgb, var(--cor-complementar) 35%, transparent);
-}
-
-.colunaDois ul li::marker {
-    color: var(--cor-secundaria);
-    font-size: 25px;
-}
-
-.tituloDeSecao {
-    font-size: 34px;
-    color: var(--cor-texto);
-}
-
-.subtitulo {
-    font-size: 13px;
-    font-weight: bold;
-}
-
-span {
-    font-weight: bold;
-    color: var(--cor-texto2);
-}
-
-/* BLOCO EDITORIAL FEMININO */
-
-.img-editorial {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 1px solid var(--cor-complementar);
-}
-
-.grid-metricas {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    margin-top: 24px;
-    margin-right: 25px;
-}
-
-.card-metrica {
-    background-color: var(--cor-card);
-    border: 1px solid var(--cor-complementar);
-    border-radius: 6px;
-    padding: 18px 14px;
-}
-
-.card-metrica .valor-metrica {
-    display: block;
-    color: var(--cor-secundaria);
-    font-size: 24px;
-    margin-bottom: 6px;
-}
-
-.card-metrica h3 {
-    font-size: 15px;
-    color: var(--cor-texto2);
-    margin-bottom: 4px;
-}
-
-.card-metrica p {
-    font-size: 13px;
-}
-
-/* BLOCO PIRÂMIDE OLFATIVA UNISSEX */
-
-.secao-piramide {
-    padding-top: 20px;
-}
-
-.lista-piramide {
-    padding: 24px 0 40px;
-}
-
-.passos dt .subtitulo {
-    display: block;
-    font-size: 13px;
-    margin-bottom: 6px;
-}
-
-.passos dd {
-    margin-left: 0;
-    font-size: 15px;
-}
-
-@media (max-width: 768px) {
-    .grid-metricas {
-        grid-template-columns: 1fr;
-    }
-
-    .img-editorial {
-        height: 220px;
+    .menu-principal a {
+        display: block;
+        padding: 14px 0;
     }
 }
 
@@ -603,71 +272,367 @@ footer ul {
     }
 }
 
-/* RESPONSIVIDADE E MENU LATERAL */
+/* PÁGINA INICIAL (HOME) */
 
-#botao-menu {
-    display: none;
-    background-color: transparent;
-    border: 1px solid var(--cor-secundaria);
+.secao-hero {
+    padding: 60px 90px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.texto-hero h2 {
+    font-size: 75px;
+    max-width: 15ch;
+    line-height: 75px;
+    padding-bottom: 15px;
+}
+
+.texto-hero p {
+    max-width: 60ch;
+    padding-bottom: 22px;
+    font-size: 20px;
+}
+
+.secao-hero img {
+    width: 600px;
+    height: auto;
+    border-radius: 5px;
+    border: 1px solid var(--cor-complementar);
+}
+
+.secao h2 {
     color: var(--cor-secundaria);
-    border-radius: 4px;
-    width: 40px;
-    height: 36px;
-    margin-right: 15px;
-    font-size: 18px;
-    z-index: 20;
+    margin: 16px 90px;
+    font-size: 40px;
+}
 
-    cursor: pointer;
+.lista-escolher {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 24px;
+    list-style: none;
+    padding: 16px 90px;
+}
+
+.passos {
+    background-color: var(--cor-card);
+    border: 2px solid var(--cor-complementar);
+    border-radius: 5px;
+    padding: 40px 30px;
+}
+
+.passos span {
+    color: var(--cor-secundaria);
+    font-size: 40px;
+}
+
+.passos h3 {
+    font-size: 28px;
+}
+
+.passos p {
+    font-size: 18px;
+}
+
+.secao-tabela {
+    padding: 16px 90px;
+    margin-bottom: 60px;
+}
+
+.secao-tabela h2 {
+    color: var(--cor-secundaria);
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+.tabela-precos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--cor-card);
+    text-align: left;
+}
+
+.tabela-precos caption {
+    text-align: left;
+    padding-bottom: 1rem;
+    color: var(--cor-texto);
+}
+
+.tabela-precos thead th {
+    background-color: var(--cor-complementar);
+    color: var(--cor-texto);
+    text-transform: uppercase;
+}
+
+.tabela-precos th,
+.tabela-precos td {
+    padding: 1rem 1.5rem;
+    color: var(--cor-texto);
+    border-bottom: 1px solid var(--cor-complementar);
+}
+
+.tabela-precos .preco {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+/*responsividade */
+
+@media (max-width: 768px) {
+
+    .secao-hero {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .texto-hero h2 {
+        font-size: 40px;
+        line-height: 44px;
+    }
+
+    .secao-hero img {
+        width: 100%;
+    }
+
+    .secao h2 {
+        margin: 16px 0;
+        font-size: 30px;
+    }
+
+    .lista-escolher {
+        grid-template-columns: 1fr;
+        padding: 16px 0;
+    }
+
+    .secao-tabela {
+        padding: 16px 0;
+    }
+
+    .tabela-precos th,
+    .tabela-precos td {
+        padding: 0.5rem;
+        font-size: 14px;
+    }
+
+    .imagemprincipal {
+        margin-top: 30px;
+    }
+}
+
+/* SEÇÃO DE CARDS DE PERFUMES */
+
+.secaoDestaques {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    padding: 20px 60px 60px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-de-fundo-card);
+    border: 1px solid color-mix(in srgb, var(--cor-secundaria) 25%, transparent);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.card div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 85%;
+    align-self: center;
+    padding: 16px 0;
+}
+
+.card .titulo {
+    font-weight: bolder;
+    font-size: 25px;
+    margin-bottom: 6px;
+}
+
+.card .descricao {
+    margin-bottom: 16px;
+}
+
+.card .preco {
+    margin-top: auto;
+    font-weight: bolder;
+    font-size: 15px;
+    color: var(--cor-secundaria);
+}
+
+.card a {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-principal);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    margin-top: 12px;
+}
+
+@media (max-width: 1000px) {
+    .secaoDestaques {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 20px 20px;
+    }
 }
 
 @media (max-width: 768px) {
-    #botao-menu {
-        display: block;
+    .secaoDestaques {
+        grid-template-columns: 1fr;
+        padding: 20px 0;
     }
+}
 
-    .logoCabecalho {
-        padding-left: 40px;
-    }
+/* SEÇÕES DAS CATEGORIAS */
 
-    .cabecalho {
-        position: sticky;
-        top: 0;
-        z-index: 100;
-    }
+/* Bloco Masculino */
 
-    header nav {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: var(--cor-de-fundo-menu);
-        z-index: 10;
+.secaoNotas {
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+    align-items: center;
+    padding: 35px 0 40px 35px;
+}
 
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.3s ease;
-    }
+.colunaUm {
+    width: 49%;
+}
 
-    header nav.aberto {
-        max-height: 320px;
-        border-bottom: 2px solid var(--cor-secundaria);
-    }
+.colunaDois {
+    width: 49%;
+}
 
-    .menu-principal {
+.colunaDois ul li {
+    color: var(--cor-texto);
+    padding: 30px 10px 30px 10px;
+    border-bottom: 1px solid color-mix(in srgb, var(--cor-complementar) 35%, transparent);
+}
+
+.colunaDois ul li::marker {
+    color: var(--cor-secundaria);
+    font-size: 25px;
+}
+
+.caixa-notas {
+    background-color: var(--cor-card);
+    border: solid color-mix(in srgb, var(--cor-secundaria) 25%, transparent) 1px;
+    border-radius: 10px;
+    padding: 12px 36px;
+    width: 100%;
+}
+
+.caixa-notas ul {
+    padding-left: 20px;
+}
+
+@media (max-width: 768px) {
+
+    .secaoNotas {
         flex-direction: column;
-        gap: 0;
-        margin: 0;
-        padding: 20px 20px;
+        padding: 32px 20px;
     }
 
-    .menu-principal li {
-        border-bottom: 1px solid color-mix(in srgb, var(--cor-complementar) 35%, transparent);
+    .colunaUm {
+        width: 100%;
     }
 
-    .menu-principal a {
-        display: block;
-        padding: 14px 0;
+    .colunaDois {
+        width: 100%;
     }
+}
+
+/* Bloco Feminino */
+
+.img-editorial {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--cor-complementar);
+}
+
+.grid-metricas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+    margin-right: 25px;
+}
+
+.card-metrica {
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-complementar);
+    border-radius: 6px;
+    padding: 18px 14px;
+}
+
+.card-metrica .valor-metrica {
+    display: block;
+    color: var(--cor-secundaria);
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.card-metrica h3 {
+    font-size: 15px;
+    color: var(--cor-texto2);
+    margin-bottom: 4px;
+}
+
+.card-metrica p {
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .grid-metricas {
+        grid-template-columns: 1fr;
+    }
+
+    .img-editorial {
+        height: 220px;
+    }
+}
+
+/* Bloco Unissex */
+
+.secao-piramide {
+    padding-top: 20px;
+}
+
+.lista-piramide {
+    padding: 24px 0 40px;
+}
+
+.passos dt .subtitulo {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.passos dd {
+    margin-left: 0;
+    font-size: 15px;
 }
 
 /*CADASTRO*/
