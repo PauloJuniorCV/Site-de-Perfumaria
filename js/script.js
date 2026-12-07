@@ -5,6 +5,11 @@ botaoMenu.addEventListener("click", () => {
     menuMobile.classList.toggle("aberto");
 });
 
+document.addEventListener("click", (evento) => {
+    if (!menuMobile.contains(evento.target) && !botaoMenu.contains(evento.target)) {
+        menuMobile.classList.remove("aberto");
+    }
+});
 
 const form = document.getElementById("form-cadastro");
 const sucesso = document.getElementById("mensagem-sucesso");
