@@ -22,6 +22,7 @@ form.addEventListener("submit", (evento) => {
     const email = document.getElementById("email").value.trim();
     const senha = document.getElementById("senha").value.trim();
     const confirmar = document.getElementById("confirmar-senha").value.trim();
+    const telefone = document.getElementById("telefone").value.trim();
 
     // Limpa os erros anteriores
     document.querySelectorAll(".erro").forEach((erro) => {
@@ -40,6 +41,11 @@ form.addEventListener("submit", (evento) => {
         valido = false;
     }
 
+    if (!/^\(\d{2}\) \d{5}-\d{4}$/.test(telefone)) {
+        document.getElementById("erro-telefone").textContent = "Use o formato (84) 98888-8888.";
+        valido = false;
+    }
+
     if (senha.length < 6) {
         document.getElementById("erro-senha").textContent = "A senha precisa ter no mínimo 6 caracteres.";
         valido = false;
@@ -50,8 +56,25 @@ form.addEventListener("submit", (evento) => {
         valido = false;
     }
 
-    if (valido && confirm("Deseja enviar o cadastro?")) {
+    if (valido) {
         sucesso.textContent = "Cadastro realizado com sucesso!";
         sucesso.classList.add("visivel");
     }
+});
+form.addEventListener("reset", (evento) => {
+    const confirmou = confirm("Deseja realmente limpar todos os campos?");
+
+    if (!confirmou) {
+        evento.preventDefault();
+        return;
+    }
+
+    document.querySelectorAll(".erro").forEach((erro) => {
+        erro.textContent = "";
+    });
+    document.querySelectorAll(".invalido").forEach((campo) => {
+        campo.classList.remove("invalido");
+    });
+    sucesso.classList.remove("visivel");
+    sucesso.textContent = "";
 });

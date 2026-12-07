@@ -29,7 +29,7 @@
     <main class="conteudo">
 
         <section class="secao-formulario">
-            <h2>Cadastre-se na Aura Essence</h2>
+            <h1>Cadastre-se na Aura Essence</h1>
             <p>Receba novidades, lançamentos e ofertas exclusivas das nossas fragrâncias.</p>
 
             <form id="form-cadastro" action="#" method="post" novalidate>
@@ -39,19 +39,19 @@
 
                     <div class="campo">
                         <label for="nome">Nome completo</label>
-                        <input class="entrada" type="text" id="nome" name="nome" placeholder=" " minlength="3" maxlength="80" required>
+                        <input class="entrada" type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" minlength="3" maxlength="80" required>
                         <span class="erro" id="erro-nome"></span>
                     </div>
 
                     <div class="campo">
                         <label for="email">E-mail</label>
-                        <input class="entrada" type="email" id="email" name="email" placeholder=" " required>
+                        <input class="entrada" type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
                         <span class="erro" id="erro-email"></span>
                     </div>
 
                     <div class="campo">
                         <label for="telefone">Telefone</label>
-                        <input class="entrada" type="tel" id="telefone" name="telefone" placeholder=" " pattern="\(\d{2}\) \d{5}-\d{4}" title="Formato: (DDD) 99999-9999" maxlength="15" required>
+                        <input class="entrada" type="tel" id="telefone" name="telefone" placeholder="Ex: (84) 98888-8888" pattern="\(\d{2}\) \d{5}-\d{4}" maxlength="15" required>
                         <span class="erro" id="erro-telefone"></span>
                     </div>
                 </fieldset>
@@ -61,13 +61,13 @@
 
                     <div class="campo">
                         <label for="senha">Senha</label>
-                        <input class="entrada" type="password" id="senha" name="senha" placeholder=" " minlength="6" required>
+                        <input class="entrada" type="password" id="senha" name="senha" placeholder="Mínimo de 6 caracteres" minlength="6" required>
                         <span class="erro" id="erro-senha"></span>
                     </div>
 
                     <div class="campo">
                         <label for="confirmar-senha">Confirmar senha</label>
-                        <input class="entrada" type="password" id="confirmar-senha" name="confirmar-senha" placeholder=" " minlength="6" required>
+                        <input class="entrada" type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Repita a senha" minlength="6" required>
                         <span class="erro" id="erro-confirmar-senha"></span>
                     </div>
                 </fieldset>
@@ -123,6 +123,7 @@
 
                 <div class="botoes-form">
                     <button type="submit" class="btn-dourado">Cadastrar</button>
+                    <button type="reset" class="btn-contorno">Limpar</button>
                 </div>
 
             </form>
